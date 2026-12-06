@@ -1871,3 +1871,49 @@ footer small{
   .legal-header img{width:132px}
   .legal-main{padding-top:54px}
 }
+
+
+/* December 2026 — final mobile layout, after desktop photography overrides */
+@media (max-width: 900px){
+  .hero{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}
+  .hero-copy,.hero-frame{min-width:0;min-height:0!important}
+  .hero-copy{padding:40px 5vw 28px;gap:28px}
+  .hero-copy h1{font-size:clamp(42px,16vw,110px);line-height:.88;margin:12px 0;max-width:100%}
+  .hero-meta{margin:0;gap:12px;padding-top:20px}
+  .hero-meta p{margin:0}
+  .hero-frame{width:100%;aspect-ratio:4/3;border-left:0;padding:0}
+  .hero-photo-local{background-size:contain!important;background-position:center!important}
+  .frame-index{top:12px;left:12px}.frame-note{bottom:12px;right:12px}
+  .photo-story,.founder{grid-template-columns:minmax(0,1fr)!important}
+  .story-main img,.story-grid .story-img{min-height:0!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+  .founder-photo,.culture-photo{min-height:0!important;aspect-ratio:4/3;background-size:contain!important;background-position:center!important;background-color:var(--dark)}
+  .founder-main{min-height:0!important;gap:48px;padding:36px 5vw}
+  .founder-copy h2{font-size:clamp(32px,12vw,90px);line-height:.95}
+  .radio-grid-art,.radio-art-card,.radio-player-panel,.radio-art-copy{min-width:0;max-width:100%}
+  .radio-art-wrap{aspect-ratio:auto!important}
+  .radio-art-wrap img{height:auto!important;max-height:none!important;object-fit:contain!important}
+  .radio-player-panel iframe{max-width:100%}
+  .intro>*,.projects-head>*,.radio-head>*,.proposals>*,.footer-links,.footer-lead,.culture-copy{min-width:0}
+}
+@media (max-width: 640px){
+  .site-header{min-height:96px;padding:0 5vw}
+  .logo-shell{width:150px;height:96px;display:flex;align-items:center}
+  .logo-shell img{position:static;width:140px;max-width:100%;height:auto}
+  .menu{min-height:44px} .site-header nav{top:96px;padding:20px 5vw}
+  .hero-copy{padding:32px 5vw 24px;gap:22px}
+  .hero-meta{grid-template-columns:1fr 1fr;font-size:9px}
+  .intro,.projects-head,.radio-head,.proposals{grid-template-columns:minmax(0,1fr)!important;gap:16px;padding:48px 5vw}
+  .intro .body-copy,.radio-head .radio-partner-links,.proposals .proposal-copy{grid-column:1;margin-top:0}
+  .intro h2,.projects-head h2,.radio-head h2,.proposals h2,.culture-copy h2,.footer-lead h2{font-size:clamp(36px,12vw,70px);line-height:.94}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div{min-height:145px;padding:20px 5vw}
+  .projects-grid,.story-grid,.culture-split,.radio-grid-art{grid-template-columns:minmax(0,1fr)!important}
+  .projects-grid .project-card{grid-template-columns:24px minmax(0,1fr) 24px!important;gap:12px;padding:24px 5vw;min-height:220px}
+  .project-logo-box{min-width:0}.project-main p{overflow-wrap:anywhere}
+  .culture-copy{min-height:0;padding:40px 5vw}
+  .radio-grid-art{width:90%;gap:24px}.radio-art-card:last-child{grid-column:auto}
+  .radio-art-copy h3{font-size:clamp(25px,8vw,42px)}
+  .radio-actions-static{flex-wrap:wrap}.radio-player-head{flex-wrap:wrap}
+  footer{grid-template-columns:minmax(0,1fr);gap:36px;padding:48px 5vw 24px}
+  .consent-banner{max-height:75vh;overflow-y:auto;bottom:max(10px,env(safe-area-inset-bottom))}
+  .consent-actions button,.sc-enable{min-height:44px}
+}
